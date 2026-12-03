@@ -1,0 +1,21 @@
+{
+  "experiment": "sanity",
+  "games": 1000,
+  "seeds": [
+    0,
+    999
+  ],
+  "policies": [
+    "task_runner",
+    "random"
+  ],
+  "config": {
+    "bar_steps": 33,
+    "ticks_per_step": 3,
+    "kill_cooldown": 5,
+    "p_random_step": 0.2,
+    "max_ticks": 300,
+    "dead_vote": "skip"
+  },
+  "commit": "cfba5bc"
+}

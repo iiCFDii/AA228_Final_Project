@@ -1,0 +1,32 @@
+{
+  "experiment": "evaluate",
+  "config": {
+    "bar_steps": 33,
+    "ticks_per_step": 3,
+    "kill_cooldown": 5,
+    "p_random_step": 0.2,
+    "max_ticks": 300,
+    "dead_vote": "skip",
+    "style": "base"
+  },
+  "policies": [
+    "task_runner",
+    "threshold:theta=0.6",
+    "rollout_vote",
+    "qmdp",
+    "pomcp:sims=300,pref=30,rollout=surrogate",
+    "pomcp:sims=300,pref=30,rollout=surrogate,info=false"
+  ],
+  "belief_defaults": {
+    "n": 500,
+    "eps": 0.05,
+    "temper": 0.7,
+    "eps_pos": 0.001
+  },
+  "seeds": [
+    200000,
+    201999
+  ],
+  "workers": 14,
+  "commit": "c7f4ab4"
+}

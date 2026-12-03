@@ -1,0 +1,5 @@
+belief_skip_temper0.5: crew win 0.603 [0.572, 0.633] | tasks 603 ejected 0 kills 397 timeout 0 | correct 0 wrong 0 | meetings 2.62 | brier 0.427 | s/meeting nan s/tick nan | wall 17s
+belief_skip_temper0.7: crew win 0.603 [0.572, 0.633] | tasks 603 ejected 0 kills 397 timeout 0 | correct 0 wrong 0 | meetings 2.62 | brier 0.422 | s/meeting nan s/tick nan | wall 17s
+belief_skip_temper1.0: crew win 0.603 [0.572, 0.633] | tasks 603 ejected 0 kills 397 timeout 0 | correct 0 wrong 0 | meetings 2.62 | brier 0.427 | s/meeting nan s/tick nan | wall 17s
+belief_skip_eps0.2_temper1.0: crew win 0.603 [0.572, 0.633] | tasks 603 ejected 0 kills 397 timeout 0 | correct 0 wrong 0 | meetings 2.62 | brier 0.428 | s/meeting nan s/tick nan | wall 18s
+belief_skip_eps_pos0.05_temper0.7: crew win 0.599 [0.568, 0.629] | tasks 599 ejected 0 kills 401 timeout 0 | correct 0 wrong 0 | meetings 2.62 | brier 0.415 | s/meeting nan s/tick nan | wall 18s

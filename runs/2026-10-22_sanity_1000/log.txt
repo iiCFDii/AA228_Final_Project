@@ -1,0 +1,3 @@
+task_runner: n=1000 crew win 0.587 [0.556, 0.617] | tasks 587 ejected 0 kills 413 timeout 0 | mean ticks 46.6 | mean kills 3.99 | mean meetings 2.62 | detective dead 0.656 | 2211.5 games/s (0.5s)
+random: n=1000 crew win 0.350 [0.321, 0.380] | tasks 350 ejected 0 kills 650 timeout 0 | mean ticks 51.1 | mean kills 4.44 | mean meetings 2.89 | detective dead 0.781 | 2292.9 games/s (0.4s)
+saved runs/2026-10-22_sanity_1000

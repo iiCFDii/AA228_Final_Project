@@ -1,0 +1,5 @@
+rollout_vote: crew win 0.771 [0.744, 0.796] | tasks 346 ejected 425 kills 229 timeout 0 | correct 425 wrong 175 | meetings 2.09 | brier 0.495 | s/meeting 0.189 s/tick nan | wall 30s
+pomcp_sims30_pref30_rolloutsurrogate: crew win 0.771 [0.744, 0.796] | tasks 323 ejected 448 kills 229 timeout 0 | correct 448 wrong 215 | meetings 2.05 | brier 0.516 | s/meeting 0.184 s/tick 0.018 | wall 57s
+pomcp_sims100_pref30_rolloutsurrogate: crew win 0.742 [0.714, 0.768] | tasks 287 ejected 455 kills 258 timeout 0 | correct 455 wrong 240 | meetings 2.13 | brier 0.525 | s/meeting 0.179 s/tick 0.058 | wall 124s
+pomcp_sims300_pref30_rolloutsurrogate: crew win 0.774 [0.747, 0.799] | tasks 276 ejected 498 kills 226 timeout 0 | correct 498 wrong 208 | meetings 2.27 | brier 0.543 | s/meeting 0.207 s/tick 0.179 | wall 313s
+pomcp_sims1000_pref30_rolloutsurrogate: crew win 0.799 [0.773, 0.823] | tasks 252 ejected 547 kills 201 timeout 0 | correct 547 wrong 212 | meetings 2.73 | brier 0.575 | s/meeting 0.267 s/tick 0.613 | wall 1047s

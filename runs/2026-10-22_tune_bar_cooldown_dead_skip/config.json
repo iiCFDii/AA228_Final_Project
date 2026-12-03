@@ -1,0 +1,32 @@
+{
+  "experiment": "tune_bar_cooldown",
+  "games": 1000,
+  "seeds": [
+    0,
+    999
+  ],
+  "policy": "task_runner",
+  "bars": [
+    12,
+    18,
+    24,
+    30,
+    36
+  ],
+  "cooldowns": [
+    3,
+    5,
+    7,
+    9
+  ],
+  "dead_vote": "skip",
+  "base_config": {
+    "bar_steps": 24,
+    "ticks_per_step": 3,
+    "kill_cooldown": 5,
+    "p_random_step": 0.2,
+    "max_ticks": 300,
+    "dead_vote": "skip"
+  },
+  "commit": "52b31c7+dirty"
+}

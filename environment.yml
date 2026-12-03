@@ -1,0 +1,14 @@
+# conda env for the AA228/CS238 final project
+# create: conda env create -f environment.yml
+name: cs238_project
+channels:
+  - defaults
+dependencies:
+  - python=3.12.15
+  - pip
+  - pip:
+      - numpy==2.5.3
+      - scipy==1.18.1
+      - pandas==3.0.6
+      - matplotlib==3.11.2
+      - pytest==9.1.1

@@ -1,0 +1,12 @@
+bar  24 cd 2: crew win 0.540 [0.509, 0.571] tasks 279 ejected 261 kills 460 timeout 0 | ticks 28.4 kills 3.84 meetings 1.99 det dead 0.72
+bar  24 cd 3: crew win 0.719 [0.690, 0.746] tasks 465 ejected 254 kills 281 timeout 0 | ticks 30.2 kills 3.44 meetings 2.07 det dead 0.66
+bar  24 cd 5: crew win 0.981 [0.971, 0.988] tasks 796 ejected 185 kills 19 timeout 0 | ticks 29.0 kills 2.42 meetings 1.71 det dead 0.44
+bar  36 cd 2: crew win 0.308 [0.280, 0.337] tasks 27 ejected 281 kills 692 timeout 0 | ticks 31.4 kills 4.29 meetings 2.15 det dead 0.82
+bar  36 cd 3: crew win 0.362 [0.333, 0.392] tasks 63 ejected 299 kills 638 timeout 0 | ticks 35.9 kills 4.18 meetings 2.40 det dead 0.83
+bar  36 cd 5: crew win 0.581 [0.550, 0.611] tasks 279 ejected 302 kills 419 timeout 0 | ticks 42.5 kills 3.79 meetings 2.52 det dead 0.72
+bar  48 cd 2: crew win 0.284 [0.257, 0.313] tasks 3 ejected 281 kills 716 timeout 0 | ticks 31.8 kills 4.32 meetings 2.16 det dead 0.83
+bar  48 cd 3: crew win 0.305 [0.277, 0.334] tasks 3 ejected 302 kills 695 timeout 0 | ticks 36.4 kills 4.26 meetings 2.42 det dead 0.85
+bar  48 cd 5: crew win 0.356 [0.327, 0.386] tasks 27 ejected 329 kills 644 timeout 0 | ticks 45.7 kills 4.16 meetings 2.68 det dead 0.82
+bar  72 cd 2: crew win 0.281 [0.254, 0.310] tasks 0 ejected 281 kills 719 timeout 0 | ticks 31.8 kills 4.33 meetings 2.16 det dead 0.83
+bar  72 cd 3: crew win 0.302 [0.274, 0.331] tasks 0 ejected 302 kills 698 timeout 0 | ticks 36.4 kills 4.27 meetings 2.42 det dead 0.85
+bar  72 cd 5: crew win 0.333 [0.304, 0.363] tasks 0 ejected 333 kills 667 timeout 0 | ticks 46.0 kills 4.19 meetings 2.69 det dead 0.83

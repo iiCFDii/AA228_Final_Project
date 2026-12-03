@@ -1,0 +1,5 @@
+threshold_theta0.5: crew win 0.743 [0.715, 0.769] | tasks 250 ejected 493 kills 257 timeout 0 | correct 493 wrong 186 | meetings 2.03 | brier 0.513 | s/meeting nan s/tick nan | wall 12s
+threshold_theta0.6: crew win 0.746 [0.718, 0.772] | tasks 292 ejected 454 kills 254 timeout 0 | correct 454 wrong 107 | meetings 2.16 | brier 0.493 | s/meeting nan s/tick nan | wall 13s
+threshold_theta0.7: crew win 0.742 [0.714, 0.768] | tasks 337 ejected 405 kills 258 timeout 0 | correct 405 wrong 57 | meetings 2.29 | brier 0.476 | s/meeting nan s/tick nan | wall 14s
+threshold_theta0.8: crew win 0.732 [0.704, 0.759] | tasks 380 ejected 352 kills 268 timeout 0 | correct 352 wrong 25 | meetings 2.36 | brier 0.470 | s/meeting nan s/tick nan | wall 15s
+threshold_theta0.9: crew win 0.720 [0.691, 0.747] | tasks 415 ejected 305 kills 280 timeout 0 | correct 305 wrong 8 | meetings 2.43 | brier 0.458 | s/meeting nan s/tick nan | wall 15s

@@ -1,0 +1,4 @@
+task_runner: crew win 0.873 [0.851, 0.892] | tasks 873 ejected 0 kills 127 timeout 0 | correct 0 wrong 0 | meetings 2.51 | brier nan | s/meeting nan s/tick nan | wall 0s
+threshold_theta0.6: crew win 0.903 [0.883, 0.920] | tasks 453 ejected 450 kills 97 timeout 0 | correct 450 wrong 141 | meetings 2.19 | brier 0.545 | s/meeting nan s/tick nan | wall 14s
+rollout_vote: crew win 0.895 [0.874, 0.913] | tasks 531 ejected 364 kills 105 timeout 0 | correct 364 wrong 181 | meetings 2.08 | brier 0.551 | s/meeting 0.194 s/tick nan | wall 33s
+pomcp_sims300_pref30_rolloutsurrogate: crew win 0.875 [0.853, 0.894] | tasks 459 ejected 416 kills 125 timeout 0 | correct 416 wrong 259 | meetings 2.47 | brier 0.636 | s/meeting 0.201 s/tick 0.172 | wall 369s

@@ -1,0 +1,31 @@
+{
+  "experiment": "evaluate",
+  "config": {
+    "bar_steps": 33,
+    "ticks_per_step": 3,
+    "kill_cooldown": 5,
+    "p_random_step": 0.2,
+    "max_ticks": 300,
+    "dead_vote": "skip",
+    "style": "base"
+  },
+  "policies": [
+    "threshold:theta=0.5",
+    "threshold:theta=0.6",
+    "threshold:theta=0.7",
+    "threshold:theta=0.8",
+    "threshold:theta=0.9"
+  ],
+  "belief_defaults": {
+    "n": 500,
+    "eps": 0.05,
+    "temper": 0.7,
+    "eps_pos": 0.001
+  },
+  "seeds": [
+    100000,
+    100999
+  ],
+  "workers": 14,
+  "commit": "a4fc291"
+}

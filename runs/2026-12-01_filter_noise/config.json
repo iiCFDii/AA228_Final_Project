@@ -1,0 +1,24 @@
+{
+  "experiment": "filter_noise",
+  "games": 300,
+  "seeds": [
+    100000,
+    100299
+  ],
+  "belief_defaults": {
+    "n": 500,
+    "eps": 0.05,
+    "temper": 0.7,
+    "eps_pos": 0.001
+  },
+  "twin_seeds": [
+    1,
+    2
+  ],
+  "variants": [
+    "particle",
+    "particle_meeting",
+    "exact"
+  ],
+  "commit": "c4f5840+dirty"
+}

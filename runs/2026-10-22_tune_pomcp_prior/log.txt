@@ -1,0 +1,3 @@
+pomcp_sims100_c1.0_pref10: crew win 0.768 [0.729, 0.803] | tasks 131 ejected 253 kills 116 timeout 0 | correct 253 wrong 107 | meetings 2.31 | brier 0.544 | s/meeting 0.234 s/tick 0.068 | wall 73s
+pomcp_sims100_c1.0_pref30: crew win 0.780 [0.742, 0.814] | tasks 153 ejected 237 kills 110 timeout 0 | correct 237 wrong 88 | meetings 2.10 | brier 0.465 | s/meeting 0.194 s/tick 0.065 | wall 68s
+pomcp_sims100_c1.0_pref100: crew win 0.760 [0.721, 0.795] | tasks 178 ejected 202 kills 120 timeout 0 | correct 202 wrong 83 | meetings 2.11 | brier 0.501 | s/meeting 0.197 s/tick 0.065 | wall 68s

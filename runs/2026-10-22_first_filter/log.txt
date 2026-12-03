@@ -1,0 +1,13 @@
+tune theta 0.5: crew win 0.712 [0.671, 0.750] correct 264 wrong 215 (35s)
+tune theta 0.6: crew win 0.708 [0.667, 0.746] correct 255 wrong 188 (36s)
+tune theta 0.7: crew win 0.710 [0.669, 0.748] correct 246 wrong 165 (38s)
+tune theta 0.8: crew win 0.714 [0.673, 0.752] correct 230 wrong 136 (40s)
+tune theta 0.9: crew win 0.726 [0.685, 0.763] correct 218 wrong 109 (42s)
+tune theta 0.95: crew win 0.716 [0.675, 0.754] correct 197 wrong 82 (43s)
+tune theta 0.99: crew win 0.724 [0.683, 0.761] correct 169 wrong 46 (47s)
+best theta on held out seeds: 0.9
+task_runner: crew win 0.582 [0.560, 0.603] | tasks 1163 ejected 0 kills 837 timeout 0 | correct 0 wrong 0 | meetings 2.69 | brier nan | 0.000 s/game
+counter: crew win 0.709 [0.688, 0.728] | tasks 793 ejected 624 kills 583 timeout 0 | correct 624 wrong 0 | meetings 2.30 | brier nan | 0.000 s/game
+threshold_0.9: crew win 0.707 [0.687, 0.727] | tasks 504 ejected 910 kills 586 timeout 0 | correct 910 wrong 447 | meetings 2.09 | brier 0.721 | 0.086 s/game
+belief_skip: crew win 0.586 [0.564, 0.607] | tasks 1171 ejected 0 kills 829 timeout 0 | correct 0 wrong 0 | meetings 2.65 | brier 0.643 | 0.127 s/game
+saved runs/2026-10-22_first_filter

@@ -1,0 +1,5 @@
+task_runner: crew win 0.573 [0.551, 0.595] | tasks 1146 ejected 0 kills 854 timeout 0 | correct 0 wrong 0 | meetings 2.68 | brier nan | s/meeting nan s/tick nan | wall 0s
+counter: crew win 0.598 [0.576, 0.619] | tasks 1107 ejected 89 kills 804 timeout 0 | correct 89 wrong 0 | meetings 2.63 | brier nan | s/meeting nan s/tick nan | wall 0s
+belief_skip: crew win 0.583 [0.561, 0.604] | tasks 1165 ejected 0 kills 835 timeout 0 | correct 0 wrong 0 | meetings 2.66 | brier 0.425 | s/meeting nan s/tick nan | wall 49s
+threshold_theta0.6: crew win 0.753 [0.734, 0.772] | tasks 554 ejected 953 kills 493 timeout 0 | correct 953 wrong 222 | meetings 2.20 | brier 0.502 | s/meeting nan s/tick nan | wall 41s
+rollout_vote: crew win 0.767 [0.748, 0.785] | tasks 679 ejected 855 kills 466 timeout 0 | correct 855 wrong 364 | meetings 2.09 | brier 0.498 | s/meeting 0.342 s/tick nan | wall 108s

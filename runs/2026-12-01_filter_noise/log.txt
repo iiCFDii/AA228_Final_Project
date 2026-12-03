@@ -1,0 +1,4 @@
+particle: mean TV 0.273 over 470 meetings (median 0.228)
+particle_meeting: mean TV 0.280 over 470 meetings (median 0.236)
+exact: mean TV 0.130 over 470 meetings (median 0.096)
+wall 37s

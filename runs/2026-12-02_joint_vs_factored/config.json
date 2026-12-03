@@ -1,0 +1,19 @@
+{
+  "experiment": "joint_vs_factored",
+  "seeds": [
+    0,
+    11
+  ],
+  "particles": [
+    2000,
+    8000
+  ],
+  "ticks": 30,
+  "config": {
+    "kill_cooldown": 1000000,
+    "bar_steps": 1000000,
+    "max_ticks": 60
+  },
+  "eps": 0.001,
+  "commit": "5a32395+dirty"
+}
